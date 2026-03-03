@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso Francisco Mairlon · 113 Sul · Documentos Judiciais</title>
+    <!-- Fonts & style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f7fb;
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 20px 40px -12px rgba(0,20,50,0.15);
+            padding: 2.5rem 2.2rem;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-bottom: 0.3rem;
+            background: linear-gradient(165deg, #0f2b4b, #1e3a5f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            color: #4a5a72;
+            border-left: 5px solid #a0c4ff;
+            padding-left: 1.2rem;
+            margin-bottom: 2.2rem;
+            font-weight: 400;
+            background: #f0f4fe;
+            border-radius: 0 12px 12px 0;
+            width: fit-content;
+            padding: 0.7rem 1.5rem 0.7rem 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin: 2rem 0 1.2rem 0;
+            padding-bottom: 0.4rem;
+            border-bottom: 3px solid #dde3ed;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .section-title i {
+            font-size: 1.6rem;
+            color: #2563eb;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #e9eef3;
+            border-radius: 20px;
+            padding: 1.5rem 1.3rem;
+            box-shadow: 0 6px 12px -6px rgba(0,0,0,0.05);
+            transition: 0.15s ease;
+        }
+
+        .card:hover {
+            border-color: #b9d1f0;
+            box-shadow: 0 12px 22px -10px rgba(30,60,130,0.15);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #d4e2fc;
+            color: #1e3a8a;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 30px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            border: 1px solid #aac3e8;
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+
+        .meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            background: #f1f5f9;
+            padding: 0.3rem 0.7rem;
+            border-radius: 30px;
+            color: #2c3e5c;
+            display: inline-block;
+            margin: 0.6rem 0 0.9rem 0;
+        }
+
+        .attr {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 0.8rem 0;
+            font-size: 0.9rem;
+            border-top: 1px dashed #d0ddeb;
+            padding-top: 0.8rem;
+        }
+
+        .attr-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .attr-item .label {
+            font-weight: 500;
+            color: #64748b;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+        }
+
+        .attr-item .value {
+            font-weight: 600;
+            color: #0b253b;
+        }
+
+        .fundamento-box {
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 1rem 1.3rem;
+            margin: 1rem 0 0.2rem;
+            border-left: 4px solid #2563eb;
+        }
+
+        .fundamento-box ul {
+            margin-top: 0.3rem;
+            margin-left: 1.2rem;
+        }
+
+        .fundamento-box li {
+            margin-bottom: 0.45rem;
+        }
+
+        .dispositivo {
+            background: #e4f0fa;
+            border-radius: 14px;
+            padding: 0.8rem 1.2rem;
+            font-weight: 500;
+            border: 1px solid #bbd6fb;
+            margin-top: 0.8rem;
+        }
+
+        .table-mini {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .table-mini td {
+            padding: 0.7rem 0.3rem;
+            border-bottom: 1px solid #e4eaef;
+        }
+
+        .table-mini tr:last-child td {
+            border-bottom: none;
+        }
+
+        .table-mini .proc-num {
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 600;
+            color: #0b3b5c;
+        }
+
+        .chip {
+            background: #e2eaf3;
+            border-radius: 30px;
+            padding: 0.2rem 0.8rem;
+            font-size: 0.8rem;
+            color: #253c5c;
+        }
+
+        .fonte-lista {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.2rem;
+        }
+
+        .fonte-lista li {
+            background: #f2f6fc;
+            border-radius: 60px;
+            padding: 0.5rem 1.2rem;
+            border: 1px solid #cbd9f0;
+            font-weight: 500;
+        }
+
+        .fonte-lista a {
+            text-decoration: none;
+            color: #1d4ed8;
+            font-weight: 600;
+        }
+
+        .fonte-lista a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 1px solid #eef3f9;
+            margin: 2rem 0 0.5rem;
+        }
+
+        .readme-note {
+            background: #f1f9f0;
+            border-radius: 16px;
+            padding: 1rem 1.6rem;
+            border-left: 6px solid #2e7d32;
+            color: #1e4a2a;
+            font-size: 0.95rem;
+            margin-top: 2rem;
+        }
+
+        .footer-note {
+            margin-top: 2.5rem;
+            font-size: 0.9rem;
+            color: #4b6589;
+            text-align: right;
+            border-top: 1px solid #dce5f0;
+            padding-top: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>⚖️ Caso Francisco Mairlon · 113 Sul</h1>
+    <div class="subhead">Documentos Judiciais e Decisões Históricas – atualizado até out/2025</div>
+
+    <!-- INTRO -->
+    <p style="margin-bottom: 1.8rem; font-size: 1.05rem;">O <strong>Caso da 113 Sul</strong> (Brasília) envolveu a condenação de Francisco Mairlon Barros Aguiar pelo Tribunal do Júri em 2013, posteriormente anulada pelo STJ em outubro de 2025. Abaixo, a compilação de todos os processos, decisões e fontes oficiais.</p>
+
+    <!-- PROCESSO PRINCIPAL STJ -->
+    <div class="section-title">
+        <span>📌</span> Processo principal no STJ
+    </div>
+    <div class="card-grid">
+        <div class="card" style="grid-column: span 2;">
+            <span class="badge">RECURSO ESPECIAL · AÇÃO PENAL TRANCADA</span>
+            <h3>REsp 2.232.036-DF</h3>
+            <div class="meta">Sexta Turma · julgado em 14/10/2025 · Rel. Min. Sebastião Reis Júnior</div>
+            <div class="attr">
+                <div class="attr-item"><span class="label">Órgão</span><span class="value">Sexta Turma STJ</span></div>
+                <div class="attr-item"><span class="label">Relator</span><span class="value">Min. Sebastião Reis Júnior</span></div>
+                <div class="attr-item"><span class="label">Data julgamento</span><span class="value">14/10/2025</span></div>
+            </div>
+            <div class="fundamento-box">
+                <strong>Fundamentos da decisão:</strong>
+                <ul>
+                    <li>A pronúncia e a condenação não podem ser fundamentadas exclusivamente em elementos colhidos na fase extrajudicial, sendo imprescindível a produção de provas em contraditório judicial.</li>
+                    <li>A confissão extrajudicial, desacompanhada de outros elementos de informação, não é suficiente para fundamentar a deflagração da ação penal, a decisão de pronúncia ou a condenação.</li>
+                    <li>A decisão do Tribunal do Júri deve respeitar o princípio da presunção de inocência e o devido processo legal (art. 5º, LIV e LVII, da CF/1988).</li>
+                </ul>
+            </div>
+            <div class="dispositivo">
+                <strong>⚡ Dispositivo:</strong> Trancamento da ação penal e anulação de todo o processo desde a pronúncia, com imediata expedição de alvará de soltura.
+            </div>
+        </div>
+    </div>
+
+    <!-- HC ANTERIOR E ORIGEM -->
+    <div class="section-title"><span>📂</span> Habeas Corpus e processo de origem</div>
+    <div class="card-grid">
+        <div class="card">
+            <span class="badge">HC indeferido</span>
+            <h3>HC 902.328-DF</h3>
+            <div class="meta">Min. Rogério Schietti Cruz · 29/04/2024</div>
+            <p style="margin: 0.8rem 0;"><strong>Motivo do indeferimento liminar:</strong> O writ foi impetrado contra decisão de 10/09/2015; o STJ entendeu que a condenação havia considerado material cognitivo colhido durante a instrução processual, incluindo depoimentos em juízo.</p>
+            <div class="attr">
+                <span class="chip">indeferido liminarmente</span>
+                <span class="chip">data decisão 29/04/2024</span>
+            </div>
+        </div>
+        <div class="card">
+            <span class="badge">TJDFT · origem</span>
+            <h3>Apelação Criminal (parcial)</h3>
+            <div class="meta">XXXXX-39.2009.8.07.0001</div>
+            <p><strong>Processo de origem</strong> mencionado no HC 902328. Número completo não divulgado publicamente (sigilo parcial).</p>
+            <p><span style="background:#eaeef5; padding:0.2rem 0.5rem; border-radius:12px;">Ação Penal na Vara do Júri de Brasília · condenação original em 2013</span></p>
+            <div style="margin-top:0.8rem; font-size:0.9rem;">⚠️ Número integral do TJDFT com restrição de acesso.</div>
+        </div>
+    </div>
+
+    <!-- DECISÕES RELACIONADAS (OUTROS RÉUS) -->
+    <div class="section-title"><span>⚖️</span> Decisões relacionadas no STJ – Caso 113 Sul</div>
+    <table class="table-mini" style="background:#fbfdff; border-radius:20px; overflow:hidden; border:1px solid #dfe8f2;">
+        <thead style="background:#eef3fc; font-weight:600;">
+            <tr><td style="padding:0.9rem;">Processo</td><td>Parte</td><td>Decisão</td><td>Data</td></tr>
+        </thead>
+        <tbody>
+            <tr><td class="proc-num">REsp 2.232.036-DF</td><td>Francisco Mairlon</td><td>Anulação da condenação e trancamento da ação penal</td><td>14/10/2025</td></tr>
+            <tr><td class="proc-num">REsp (não divulgado)</td><td>Adriana Villela</td><td>Anulação da condenação (3x2) <span style="font-size:0.8rem; color:#3f5780;">· Agência Brasil</span></td><td>02/09/2025</td></tr>
+            <tr><td class="proc-num">HC diversos</td><td>Outros corréus</td><td>Decisões variadas (2016-2025)</td><td>2016-2025</td></tr>
+        </tbody>
+    </table>
+    <p style="margin-top:0.5rem; font-size:0.9rem;">🔎 <em>Fonte: informativos STJ, Agência Brasil, Jusbrasil.</em></p>
+
+    <!-- OUTROS REGISTROS / JUSBRASIL -->
+    <div style="background:#f4f9ff; border-radius:18px; padding:1.2rem 1.5rem; margin: 2rem 0 1rem;">
+        <span style="font-weight:700; font-size:1.1rem;">📋 Vínculos processuais (Jusbrasil)</span>
+        <p style="margin-top:0.3rem;">Busca por "Francisco Mairlon Barros Aguiar" retorna <strong>13 processos vinculados</strong> no Jusbrasil, abrangendo diferentes fases e recursos.</p>
+    </div>
+
+    <!-- FONTES OFICIAIS -->
+    <div class="section-title"><span>🔗</span> Fontes oficiais para consulta</div>
+    <ul class="fonte-lista">
+        <li><a href="https://www.stj.jus.br" target="_blank">Portal STJ</a> · REsp 2.232.036-DF</li>
+        <li><a href="https://www.innocencebrasil.org/nossos-casos" target="_blank">Innocence Project Brasil</a> · resumo do caso</li>
+        <li><a href="https://www.jusbrasil.com.br" target="_blank">Jusbrasil</a> · Francisco Mairlon Barros Aguiar</li>
+        <li><a href="https://www.tjdft.jus.br" target="_blank">TJDFT</a> · consulta com autenticação</li>
+        <li><a href="https://agenciabrasil.ebc.com.br" target="_blank">Agência Brasil</a> · decisão Adriana Villela</li>
+    </ul>
+
+    <!-- OBSERVAÇÕES TJDFT -->
+    <div style="margin-top: 1.8rem; background:#f9f7f3; padding:0.8rem 1.2rem; border-radius:14px; border-left:5px solid #b68b40;">
+        <strong>⚠️ Observação sobre o processo de origem (TJDFT):</strong> O número completo do processo no TJDFT não foi localizado em fontes públicas, possivelmente por restrições de acesso a processos criminais ou por sigilo parcial. A ação penal tramitou na Vara do Júri de Brasília com condenação em 2013.
+    </div>
+
+    <!-- TRECHO README.md SIMULADO -->
+    <hr>
+    <div class="readme-note">
+        <strong style="font-size:1.2rem;">📄 README.md (visão geral)</strong><br>
+        <p style="margin-top:0.5rem;"># Caso Francisco Mairlon (113 Sul) – Documentos Judiciais<br>
+        Repositório com o levantamento completo dos principais documentos processuais e decisões do STJ e TJDFT relativos ao Caso da 113 Sul, que resultou na anulação da condenação de Francisco Mairlon em outubro de 2025. <br><br>
+        <strong>Estrutura:</strong><br>
+        - `index.html` – visualização organizada com cards, tabelas e fundamentos.<br>
+        - Dados extraídos de informativos do STJ, Innocence Project, Jusbrasil e Agência Brasil.<br>
+        - Inclui: REsp 2.232.036-DF, HC 902.328-DF, processos correlatos e guia de fontes.<br><br>
+        <strong>Atualização:</strong> outubro/2025. Para contribuir ou apontar correções, abra uma issue.</p>
+    </div>
+
+    <!-- rodapé com citação dos informativos -->
+    <div class="footer-note">
+        ↑ Dados compilados de informativos.trilhante.com.br · www.cognijus.com · STJ · Innocence Brasil · Acesso em 2026.
+    </div>
+
+    <!-- MARCAÇÃO GITHUB -->
+    <div style="margin-top: 1rem; color:#6582a0; background:#ecf3fa; padding:0.5rem 1rem; border-radius:40px; display:inline-block; font-size:0.8rem;">
+        📂 github.com/…/caso-113-sul · Documentos index.html + README.md
+    </div>
+</div>
+<!-- o container termina aqui -->
+</body>
+</html>
